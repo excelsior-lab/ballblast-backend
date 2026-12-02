@@ -828,6 +828,15 @@
     "regionCode": "SA"
   },
   {
+    "uid": "132BAA76-E336-4266-B7C1-0E69359751E2",
+    "username": "LuckyTiger393",
+    "score": 15,
+    "level": 3,
+    "platform": "iOS",
+    "createAt": "2026-12-02T11:46:53.494595",
+    "regionCode": "GB"
+  },
+  {
     "uid": "198C50C0-1675-42D8-B288-B5A3BB819454",
     "username": "LuckyEagle363",
     "score": 15,
@@ -889,14 +898,5 @@
     "platform": "iOS",
     "createAt": "2026-08-02T12:23:13.080967",
     "regionCode": "US"
-  },
-  {
-    "uid": "2017F6A8-0143-4C3D-8D94-854662AAA263",
-    "username": "WildBear876",
-    "score": 1,
-    "level": 1,
-    "platform": "iOS",
-    "createAt": "2026-07-27T20:11:39.541287",
-    "regionCode": "AF"
   }
 ]
