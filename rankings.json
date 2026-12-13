@@ -9,6 +9,15 @@
     "regionCode": "MA"
   },
   {
+    "uid": "0159BE45-8649-4A2D-AC78-A78350E4B445",
+    "username": "MightyBear718",
+    "score": 234676,
+    "level": 192,
+    "platform": "iOS",
+    "createAt": "2026-12-13T00:13:01.786837",
+    "regionCode": "US"
+  },
+  {
     "uid": "12D9982E-8C50-4394-9CD8-F924234114A7",
     "username": "BraveFalcon569",
     "score": 179058,
@@ -16,15 +25,6 @@
     "platform": "iOS",
     "createAt": "2026-01-15T20:36:20.879627",
     "regionCode": "AF"
-  },
-  {
-    "uid": "0159BE45-8649-4A2D-AC78-A78350E4B445",
-    "username": "MightyBear718",
-    "score": 162520,
-    "level": 163,
-    "platform": "iOS",
-    "createAt": "2026-12-04T18:31:24.378242",
-    "regionCode": "US"
   },
   {
     "uid": "0852e919c94e3f0a",
