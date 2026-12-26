@@ -585,6 +585,15 @@
     "regionCode": "MA"
   },
   {
+    "uid": "1D4E2AE0-D10D-4222-878F-07F4D88677BA",
+    "username": "SwiftLion279",
+    "score": 182,
+    "level": 5,
+    "platform": "iOS",
+    "createAt": "2026-12-26T02:28:51.290036",
+    "regionCode": "IQ"
+  },
+  {
     "uid": "1DF1D182-2D56-4EE4-9414-D35DA2DD3F77",
     "username": "CleverWolf1",
     "score": 170,
@@ -745,15 +754,6 @@
     "platform": "Android",
     "createAt": "2025-11-21T11:36:41.868303",
     "regionCode": "US"
-  },
-  {
-    "uid": "1D4E2AE0-D10D-4222-878F-07F4D88677BA",
-    "username": "SwiftLion279",
-    "score": 43,
-    "level": 4,
-    "platform": "iOS",
-    "createAt": "2026-12-09T15:27:19.678056",
-    "regionCode": "IQ"
   },
   {
     "uid": "0d0a88e780c68641",
