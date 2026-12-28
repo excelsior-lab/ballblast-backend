@@ -153,15 +153,6 @@
     "regionCode": "US"
   },
   {
-    "uid": "1e6ad724bdc58b42",
-    "username": "CleverBear650",
-    "score": 27991,
-    "level": 29,
-    "platform": "Android",
-    "createAt": "2026-06-06T00:52:29.355986",
-    "regionCode": "DE"
-  },
-  {
     "uid": "123BCD3F-2A74-445D-8884-76D614EC663F",
     "username": "SwiftWolf812",
     "score": 20467,
@@ -475,6 +466,15 @@
     "platform": "iOS",
     "createAt": "2026-10-26T15:13:14.519730",
     "regionCode": "US"
+  },
+  {
+    "uid": "13970901-5346-4770-9432-E59D762F9CF0",
+    "username": "MightyPanther888",
+    "score": 878,
+    "level": 6,
+    "platform": "iOS",
+    "createAt": "2026-12-28T00:46:08.581729",
+    "regionCode": "MA"
   },
   {
     "uid": "0785ecd39952c7b1",
