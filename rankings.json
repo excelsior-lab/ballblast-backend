@@ -54,6 +54,15 @@
     "regionCode": "GB"
   },
   {
+    "uid": "1ACF5E7E-ED60-4AF7-A96F-1C0320AC683D",
+    "username": "HappyPanther314",
+    "score": 80707,
+    "level": 59,
+    "platform": "iOS",
+    "createAt": "2027-01-02T08:29:57.778566",
+    "regionCode": "US"
+  },
+  {
     "uid": "17F8C72E-BBEC-4AB7-A455-FE1AD7B629A5",
     "username": "SilentWolf30",
     "score": 76394,
@@ -87,15 +96,6 @@
     "level": 36,
     "platform": "Android",
     "createAt": "2025-11-25T21:20:53.246903",
-    "regionCode": "US"
-  },
-  {
-    "uid": "1ACF5E7E-ED60-4AF7-A96F-1C0320AC683D",
-    "username": "HappyPanther314",
-    "score": 47826,
-    "level": 38,
-    "platform": "iOS",
-    "createAt": "2026-06-28T15:20:53.449522",
     "regionCode": "US"
   },
   {
